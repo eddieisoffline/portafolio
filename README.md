@@ -9,12 +9,13 @@ Cada proyecto vive en su propio repositorio de GitHub y publica un `case-study.m
 
 ## Proyectos publicados
 
-Al 2026-11-02 el sitio muestra dos casos de estudio, los dos destacados:
+Al 2026-12-18 el sitio muestra tres casos de estudio, los tres destacados:
 
 | Proyecto | Repositorio | Flujo de datos | Fecha |
 |----------|-------------|----------------|-------|
 | [Plataforma de datos para concesionarias en Google Cloud](https://www.databyeduardoan.dev/es/projects/auto-dealer-data-platform) | [`auto-dealer-data-platform`](https://github.com/eddieisoffline/auto-dealer-data-platform) | Kaggle → Cloud Storage → BigQuery → Power BI, a diario en Cloud Run. Las cifras son sintéticas. | 2026-10-05 |
 | [Mercado automotriz de México con datos vivos del INEGI](https://www.databyeduardoan.dev/es/projects/inegi-auto-market) | [`inegi-auto-market`](https://github.com/eddieisoffline/inegi-auto-market) | INEGI y Banxico → Cloud Storage → BigQuery → Looker Studio, con pronóstico, a diario en Cloud Run. Dashboard público. | 2026-10-14 |
+| [Demanda por estación en ECOBICI con datos en vivo](https://www.databyeduardoan.dev/es/projects/ecobici-demand-azure) | [`ecobici-demand-azure`](https://github.com/eddieisoffline/ecobici-demand-azure) | CSV de viajes y feed GBFS de ECOBICI → Azure Functions → ADLS Gen2 → Databricks (Delta) → Power BI, con pronóstico y riesgo de desabasto. Job semanal. | 2026-12-18 |
 
 La lista viva está en `/es/projects`. La API (`GET /projects`) es la fuente: si un proyecto no aparece ahí, tampoco aparece en el sitio.
 

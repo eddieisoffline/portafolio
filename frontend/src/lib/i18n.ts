@@ -297,7 +297,9 @@ export const copy = {
           "PostgreSQL",
           "DuckDB",
           "Spark",
-          "Delta Lake"
+          "Delta Lake",
+          "Contratos de datos",
+          "pytest"
         ]
       },
       {
@@ -306,6 +308,10 @@ export const copy = {
           "BigQuery",
           "Cloud Run",
           "Cloud Storage",
+          "Azure Databricks",
+          "Unity Catalog",
+          "Azure Functions",
+          "ADLS Gen2",
           "Terraform",
           "Docker",
           "GitHub Actions"
@@ -326,6 +332,8 @@ export const copy = {
         tools: [
           "statsmodels",
           "ARIMA",
+          "ETS",
+          "Croston/SBA/TSB",
           "Prophet",
           "scikit-learn",
           "Backtesting",
@@ -581,7 +589,9 @@ export const copy = {
           "PostgreSQL",
           "DuckDB",
           "Spark",
-          "Delta Lake"
+          "Delta Lake",
+          "Data contracts",
+          "pytest"
         ]
       },
       {
@@ -590,6 +600,10 @@ export const copy = {
           "BigQuery",
           "Cloud Run",
           "Cloud Storage",
+          "Azure Databricks",
+          "Unity Catalog",
+          "Azure Functions",
+          "ADLS Gen2",
           "Terraform",
           "Docker",
           "GitHub Actions"
@@ -610,6 +624,8 @@ export const copy = {
         tools: [
           "statsmodels",
           "ARIMA",
+          "ETS",
+          "Croston/SBA/TSB",
           "Prophet",
           "scikit-learn",
           "Backtesting",
